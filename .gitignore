@@ -1,0 +1,6 @@
+
+# Playwright
+.github/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
